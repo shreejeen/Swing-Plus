@@ -1,0 +1,6 @@
+{
+  "name": "NiftyPulse — NSE Stock Analyzer",
+  "description": "Real-time NSE stock analysis with 54-day charts, 27/54/108 SMA indicators, and automated Buy, Sell, and Wait/Hold signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
